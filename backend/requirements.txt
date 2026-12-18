@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+pydantic-settings
+anthropic
+mcp
+httpx
+pytest
+python-docx
+reportlab
+apscheduler
+python-multipart
+pytest-asyncio
